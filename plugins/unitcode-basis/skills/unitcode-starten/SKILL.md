@@ -1,0 +1,36 @@
+---
+name: unitcode-starten
+description: >
+  This skill should be used when Unitcode units are set up for the first time
+  or when several units are added at once, for example "start Unitcode",
+  "richt de units in", "startsessie", "alle units instellen", "nieuwe klant
+  instellen" or "bedrijfsprofiel maken". It collects the shared company
+  details once in bedrijfsprofiel.md and then runs the setup of every
+  purchased unit in one session.
+metadata:
+  version: "0.1.0"
+  author: Unitcode
+---
+
+# Startsessie: alle units in één keer instellen
+
+## Stap 1: welke units
+Kijk welke Unitcode-plugins zijn geïnstalleerd (namen beginnen met `unitcode-`) en bevestig met de gebruiker welke units ingesteld moeten worden. Noem de volgorde uit stap 3.
+
+## Stap 2: bedrijfsprofiel
+Leg de gegevens die meerdere units gebruiken één keer vast in `bedrijfsprofiel.md` in de map `Unitcode` (`~~bestandsopslag`), volgens `references/bedrijfsprofiel-sjabloon.md`. Vraag alleen naar de onderdelen die de gekozen units nodig hebben (zie de tabel in het sjabloon). Bestaat het profiel al, toon het en vraag alleen naar wijzigingen.
+
+## Stap 3: units na elkaar instellen
+Doorloop de instel-skill van elke gekozen unit in deze volgorde, omdat latere units gegevens van eerdere gebruiken:
+1. `ai-afspraken` (Basis)
+2. `planning-instellen` (Planning en uren)
+3. `werkbon-instellen` (Werkbon naar factuur)
+4. `rapport-instellen` (Weekrapport)
+5. `offerte-instellen` (Offerte op maat)
+6. `mailbox-instellen` (Slimme mailbox)
+7. `kennisbank-instellen` (Kennisbank)
+
+Elke instel-skill leest eerst `bedrijfsprofiel.md` en vraagt alleen wat specifiek is voor die unit. Sla tussendoor op, zodat de sessie onderbroken en later hervat kan worden. Houd in `bedrijfsprofiel.md` onder "Startsessie" bij welke units klaar zijn.
+
+## Stap 4: afronden
+Geef een overzicht: welke units zijn ingesteld, wat nog `NOG INVULLEN` is, en per unit één voorbeeldvraag om te beginnen. Stel voor om per unit een eerste test te doen met gegevens van een afgelopen week. Leg de startsessie vast met `unitcode-logboek`.

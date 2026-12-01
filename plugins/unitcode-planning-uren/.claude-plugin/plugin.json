@@ -1,6 +1,6 @@
 {
   "name": "unitcode-planning-uren",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Unitcode-unit Planning en uren: weekplanning per medewerker en project, en uren uit appjes, mail en lijsten samengebracht in één urenlijst die ook Werkbon naar factuur en Weekrapport voedt.",
   "author": {
     "name": "Unitcode"

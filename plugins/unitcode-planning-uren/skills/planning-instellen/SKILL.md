@@ -9,6 +9,8 @@ metadata:
 
 # Planning en uren instellen
 
+Lees eerst `bedrijfsprofiel.md` in de map `Unitcode` als dat bestaat. Neem bedrijfsgegevens, medewerkers, opdrachtgevers, projecten en tarieven daaruit over en vraag alleen wat ontbreekt of specifiek is voor deze unit. Wordt iets gewijzigd dat ook in het bedrijfsprofiel staat, werk het profiel dan ook bij.
+
 Resultaat: `planning-instellingen.md` in de map `Unitcode`.
 
 1. Lees het bestand als het bestaat en vraag alleen naar wijzigingen.

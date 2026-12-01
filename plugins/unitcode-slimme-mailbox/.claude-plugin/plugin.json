@@ -1,6 +1,6 @@
 {
   "name": "unitcode-slimme-mailbox",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Unitcode-unit Slimme mailbox: inkomende mail indelen, samenvatten en voorzien van een concept-antwoord in de eigen toon. De mens verstuurt altijd zelf.",
   "author": {
     "name": "Unitcode"

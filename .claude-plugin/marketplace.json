@@ -6,56 +6,56 @@
   },
   "metadata": {
     "description": "Standaard werkprocessen van Unitcode voor het MKB. Per klant worden alleen de afgenomen units aangezet.",
-    "version": "0.4.0"
+    "version": "0.5.0"
   },
   "plugins": [
     {
       "name": "unitcode-basis",
       "source": "./plugins/unitcode-basis",
-      "description": "UNIT.00 Basis: vaste werkwijze voor alle units, AI-afspraken op één A4, logboek met tijdwinst en hulp bij vragen.",
-      "version": "0.2.0",
+      "description": "UNIT.00 Basis: startsessie om alle units in één keer in te stellen, vaste werkwijze, AI-afspraken, logboek met tijdwinst en hulp.",
+      "version": "0.3.0",
       "category": "basis"
     },
     {
       "name": "unitcode-werkbon-factuur",
       "source": "./plugins/unitcode-werkbon-factuur",
       "description": "UNIT.01 Werkbon naar factuur: werkbonnen, urenbriefjes en foto's omzetten naar controleerbare factuurregels.",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "category": "administratie"
     },
     {
       "name": "unitcode-slimme-mailbox",
       "source": "./plugins/unitcode-slimme-mailbox",
       "description": "UNIT.02 Slimme mailbox: mail indelen, samenvatten en concept-antwoorden in de eigen toon. Outlook of Gmail.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "communicatie"
     },
     {
       "name": "unitcode-offerte",
       "source": "./plugins/unitcode-offerte",
       "description": "UNIT.03 Offerte op maat: van aanvraag naar offerte uit de eigen prijslijst, in de eigen huisstijl, met opvolging.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "verkoop"
     },
     {
       "name": "unitcode-planning-uren",
       "source": "./plugins/unitcode-planning-uren",
       "description": "UNIT.04 Planning en uren: weekplanning en uren uit appjes, mail en lijsten in één urenlijst.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "planning"
     },
     {
       "name": "unitcode-weekrapport",
       "source": "./plugins/unitcode-weekrapport",
       "description": "UNIT.05 Weekrapport en nacalculatie: elke maandag per project uren en kosten naast de begroting, afwijkingen bovenaan, en nacalculatie na afloop.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "rapportage"
     },
     {
       "name": "unitcode-kennisbank",
       "source": "./plugins/unitcode-kennisbank",
       "description": "UNIT.06 Kennisbank: antwoord uit eigen procedures en handleidingen, altijd met bron, en nieuwe werkwijzen vastleggen.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "kennis"
     }
   ]

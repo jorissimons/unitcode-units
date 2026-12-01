@@ -1,6 +1,6 @@
 {
   "name": "unitcode-weekrapport",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Unitcode-unit Weekrapport en nacalculatie: elke maandag per project de uren en kosten naast de begroting, afwijkingen bovenaan, en na afloop een nacalculatie.",
   "author": { "name": "Unitcode" },
   "homepage": "https://unitcode.nl",

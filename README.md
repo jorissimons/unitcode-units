@@ -6,13 +6,13 @@ Centrale bron van de standaard werkprocessen (units) van Unitcode. Ondersteunde 
 
 | Code | Plugin | Versie | Status |
 | --- | --- | --- | --- |
-| UNIT.00 | `unitcode-basis` | 0.2.0 | Eerste versie, bij elke klant verplicht |
-| UNIT.01 | `unitcode-werkbon-factuur` | 0.1.1 | Eerste versie, in test |
-| UNIT.02 | `unitcode-slimme-mailbox` | 0.1.0 | Eerste versie, testset aanwezig |
-| UNIT.03 | `unitcode-offerte` | 0.1.0 | Eerste versie, testset aanwezig |
-| UNIT.04 | `unitcode-planning-uren` | 0.1.0 | Eerste versie, testset aanwezig |
-| UNIT.05 | `unitcode-weekrapport` | 0.1.0 | Eerste versie, testset aanwezig |
-| UNIT.06 | `unitcode-kennisbank` | 0.1.0 | Eerste versie, testset aanwezig |
+| UNIT.00 | `unitcode-basis` | 0.3.0 | Eerste versie, bij elke klant verplicht |
+| UNIT.01 | `unitcode-werkbon-factuur` | 0.1.2 | Eerste versie, in test |
+| UNIT.02 | `unitcode-slimme-mailbox` | 0.1.1 | Eerste versie, testset aanwezig |
+| UNIT.03 | `unitcode-offerte` | 0.1.1 | Eerste versie, testset aanwezig |
+| UNIT.04 | `unitcode-planning-uren` | 0.1.1 | Eerste versie, testset aanwezig |
+| UNIT.05 | `unitcode-weekrapport` | 0.1.1 | Eerste versie, testset aanwezig |
+| UNIT.06 | `unitcode-kennisbank` | 0.1.1 | Eerste versie, testset aanwezig |
 
 ## Bij een klant installeren
 
@@ -23,7 +23,7 @@ Centrale bron van de standaard werkprocessen (units) van Unitcode. Ondersteunde 
 3. Installeer `unitcode-basis` en de units die de klant heeft afgenomen.
 4. Zet in Instellingen > Privacy het gebruik van gesprekken voor modeltraining uit.
 5. Maak in OneDrive (of Google Drive) een map `Unitcode` en deel die met Unitcode, zodat logboek en instellingen samen bekeken kunnen worden.
-6. Draai per unit de instel-skill samen met de klant.
+6. Doe samen met de klant de startsessie ("start Unitcode"): het bedrijfsprofiel wordt één keer vastgelegd en alle afgenomen units worden na elkaar ingesteld.
 
 Updates: Claude haalt nieuwe versies op uit deze repository. Controleer bij een nieuwe versie bij de eerste klant of de update is binnengekomen.
 
@@ -32,7 +32,7 @@ Updates: Claude haalt nieuwe versies op uit deze repository. Controleer bij een 
 1. Joris is Owner in de Claude Team-omgeving van de klant.
 2. Organisatie-instellingen > Plugins & skills > Marketplaces: voeg deze repository toe en zet automatische synchronisatie aan.
 3. Zet alleen de units aan die de klant heeft afgenomen (eventueel als verplicht).
-4. Draai per unit de instel-skill met de klant. De instellingen staan in de eigen opslag van de klant, nooit in deze repository.
+4. Doe de startsessie met de klant ("start Unitcode"). De instellingen staan in de eigen opslag van de klant, nooit in deze repository.
 
 ## Rechten
 

@@ -13,6 +13,8 @@ metadata:
 
 # AI-afspraken op één A4
 
+Lees eerst `bedrijfsprofiel.md` in de map `Unitcode` als dat bestaat. Neem bedrijfsgegevens, medewerkers, opdrachtgevers, projecten en tarieven daaruit over en vraag alleen wat ontbreekt of specifiek is voor deze unit. Wordt iets gewijzigd dat ook in het bedrijfsprofiel staat, werk het profiel dan ook bij.
+
 Stel samen met de gebruiker de AI-afspraken van het bedrijf op, of beantwoord vragen erover.
 
 ## Nieuw opstellen
