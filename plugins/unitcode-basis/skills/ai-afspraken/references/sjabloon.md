@@ -14,5 +14,5 @@ Geldig vanaf [datum]. Beheerder: [naam]. Vragen? [naam en telefoon]. Technische 
 7. Twijfel je of iets mag? Vraag het [beheerder].
 8. Gaat er iets mis, bijvoorbeeld een mail naar de verkeerde klant? Meld het dezelfde dag bij [beheerder].
 9. Nieuwe toepassing bedacht? Deel het met [beheerder], dan kijken we of het een vaste werkwijze kan worden.
-10. De Unitcode-units houden een logboek bij van wat ze doen (aantallen en tijdwinst, geen inhoud). [Beheerder] en Unitcode gebruiken dat om samen te verbeteren. Deze afspraken bekijken we elk kwartaal opnieuw.
+10. De Unitcode-units houden een logboek bij van wat ze doen (welke units in gebruik zijn, aantallen en tijdwinst, geen inhoud). [Beheerder] en Unitcode gebruiken dat om samen te verbeteren. Deze afspraken bekijken we elk kwartaal opnieuw.
 ```

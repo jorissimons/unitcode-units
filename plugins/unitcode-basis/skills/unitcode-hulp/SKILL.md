@@ -14,7 +14,7 @@ metadata:
 # Hulp bij Unitcode-units
 
 ## Welke units zijn er
-Noem de Unitcode-plugins die in deze omgeving beschikbaar zijn (namen beginnen met `unitcode-`) en geef per unit in één zin wat je ermee kunt en een voorbeeldvraag om te starten. Noem ook welke instellingenbestanden in de map `Unitcode` al bestaan.
+Noem de Unitcode-plugins die in deze omgeving beschikbaar zijn (namen beginnen met `unitcode-`) en geef per unit in één zin wat je ermee kunt en een voorbeeldvraag om te starten. Noem ook welke instellingenbestanden in de map `Unitcode` al bestaan. Werk daarna `unitcode-status.md` bij via `unitcode-logboek`.
 
 ## Er gaat iets mis
 1. Vraag kort: wat vroeg je, wat kwam eruit, wat had je verwacht?

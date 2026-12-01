@@ -7,7 +7,7 @@ Hoort bij elke klant die de stap Basis afneemt. Zorgt dat alle andere units op d
 | `unitcode-starten` | Startsessie: legt het bedrijfsprofiel één keer vast en stelt daarna alle afgenomen units na elkaar in. |
 | `unitcode-werkwijze` | Vaste regels voor alle Unitcode-units: mens keurt goed, twijfel melden, gegevens blijven bij de klant, waar de instellingen staan. |
 | `ai-afspraken` | Stelt samen met de klant de AI-afspraken op één A4 op en houdt ze bij. |
-| `unitcode-logboek` | Zet na elke taak één regel in `Unitcode/logboek.xlsx` (aantallen en tijdwinst, geen inhoud) en maakt het maandoverzicht. |
+| `unitcode-logboek` | Zet na elke taak één regel in `Unitcode/logboek.xlsx` (aantallen en tijdwinst, geen inhoud) en maakt het maandoverzicht. Houdt `Unitcode/unitcode-status.md` bij: welke units geïnstalleerd en ingesteld zijn en wanneer ze voor het laatst zijn gebruikt. |
 | `unitcode-hulp` | Beantwoordt "welke units heb ik", "hoe werkt dit" en zet een hulpvraag aan Unitcode klaar. |
 
 ## Installatie

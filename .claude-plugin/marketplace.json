@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Standaard werkprocessen van Unitcode voor het MKB. Per klant worden alleen de afgenomen units aangezet.",
-    "version": "0.6.1"
+    "version": "0.6.2"
   },
   "plugins": [
     {
       "name": "unitcode-basis",
       "source": "./plugins/unitcode-basis",
       "description": "UNIT.00 Basis: startsessie om alle units in één keer in te stellen, vaste werkwijze, AI-afspraken, logboek met tijdwinst en hulp.",
-      "version": "0.3.2",
+      "version": "0.3.3",
       "category": "basis"
     },
     {
