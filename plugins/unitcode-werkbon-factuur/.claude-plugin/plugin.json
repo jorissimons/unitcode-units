@@ -1,8 +1,0 @@
-{
-  "name": "unitcode-werkbon-factuur",
-  "version": "0.1.2",
-  "description": "Unitcode-unit Werkbon naar factuur: leest werkbonnen, urenbriefjes en foto's uit, koppelt ze aan klant, project en tarief en zet controleerbare factuurregels klaar. De mens keurt altijd goed.",
-  "author": { "name": "Unitcode" },
-  "homepage": "https://unitcode.nl",
-  "keywords": ["werkbon", "facturatie", "uren", "mkb", "unitcode"]
-}

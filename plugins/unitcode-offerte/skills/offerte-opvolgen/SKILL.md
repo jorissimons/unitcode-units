@@ -16,4 +16,6 @@ metadata:
 5. Geef op verzoek een overzicht: aantal offertes, totaal bedrag, scoringspercentage (akkoord gedeeld door verstuurd) over de gekozen periode.
 
 
+Bijlagen: via de mailkoppeling kan geen bijlage worden meegestuurd. Noem in het concept welke bijlage erbij hoort, zeg waar het bestand staat en meld dat de gebruiker het zelf toevoegt voor het versturen.
+
 Leg de taak vast met `unitcode-logboek` en volg `unitcode-werkwijze`.

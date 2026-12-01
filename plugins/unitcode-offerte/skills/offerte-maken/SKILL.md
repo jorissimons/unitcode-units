@@ -18,4 +18,6 @@ metadata:
 7. Voeg de offerte toe aan het register (status: concept). Verstuur niet; bied aan een concept-mail klaar te zetten.
 
 
+Bijlagen: via de mailkoppeling kan geen bijlage worden meegestuurd. Noem in het concept welke bijlage erbij hoort, zeg waar het bestand staat en meld dat de gebruiker het zelf toevoegt voor het versturen.
+
 Leg de taak vast met `unitcode-logboek` en volg `unitcode-werkwijze`.

@@ -6,35 +6,35 @@
   },
   "metadata": {
     "description": "Standaard werkprocessen van Unitcode voor het MKB. Per klant worden alleen de afgenomen units aangezet.",
-    "version": "0.6.0"
+    "version": "0.6.1"
   },
   "plugins": [
     {
       "name": "unitcode-basis",
       "source": "./plugins/unitcode-basis",
       "description": "UNIT.00 Basis: startsessie om alle units in één keer in te stellen, vaste werkwijze, AI-afspraken, logboek met tijdwinst en hulp.",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "category": "basis"
     },
     {
       "name": "unitcode-werkbon-factuur",
       "source": "./plugins/unitcode-werkbon-factuur",
       "description": "UNIT.01 Werkbon naar factuur: werkbonnen, urenbriefjes en foto's omzetten naar controleerbare factuurregels.",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "category": "administratie"
     },
     {
       "name": "unitcode-slimme-mailbox",
       "source": "./plugins/unitcode-slimme-mailbox",
       "description": "UNIT.02 Slimme mailbox: mail indelen, samenvatten en concept-antwoorden in de eigen toon. Outlook of Gmail.",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "category": "communicatie"
     },
     {
       "name": "unitcode-offerte",
       "source": "./plugins/unitcode-offerte",
       "description": "UNIT.03 Offerte op maat: van aanvraag naar offerte uit de eigen prijslijst, in de eigen huisstijl, met opvolging.",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "category": "verkoop"
     },
     {
@@ -62,7 +62,7 @@
       "name": "unitcode-debiteuren",
       "source": "./plugins/unitcode-debiteuren",
       "description": "UNIT.07 Debiteuren en herinneringen: openstaande facturen bijhouden en betalingsherinneringen klaarzetten.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "administratie"
     },
     {
@@ -83,7 +83,7 @@
       "name": "unitcode-gespreksverslag",
       "source": "./plugins/unitcode-gespreksverslag",
       "description": "UNIT.10 Gespreksverslag en acties: van transcript of aantekeningen naar verslag met actiepunten.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "communicatie"
     },
     {

@@ -17,6 +17,15 @@ metadata:
 ## Stap 1: welke units
 Kijk welke Unitcode-plugins zijn geïnstalleerd (namen beginnen met `unitcode-`) en bevestig met de gebruiker welke units ingesteld moeten worden. Noem de volgorde uit stap 3.
 
+## Stap 0: koppelingen controleren
+Controleer voordat het instellen begint, en leg de antwoorden vast in het bedrijfsprofiel onder "Omgeving en pakketten":
+1. Welk Claude-abonnement: Pro (één gebruiker) of Team (meerdere gebruikers, centraal beheer).
+2. Microsoft 365 of Google Workspace, en bij Microsoft: zakelijk account of persoonlijk account (Outlook.com, Hotmail).
+3. Bij een zakelijk Microsoft-account: wie de beheerder van de Microsoft-omgeving is. Die moet één keer toestemming geven voor de koppeling met Claude. Is dat nog niet gebeurd, help dan dat te regelen en stel alleen de units in die zonder mail en agenda werken.
+4. Of de mail bij Microsoft of Google staat. Staat de mail bij een andere partij, dan werken de units voor mail en agenda niet via de koppeling; meld dat.
+5. Bij Pro: of in de privacy-instellingen het gebruik van gesprekken voor modeltraining uit staat.
+Zie `references/koppelingen.md`.
+
 ## Stap 2: bedrijfsprofiel
 Leg de gegevens die meerdere units gebruiken één keer vast in `bedrijfsprofiel.md` in de map `Unitcode` (`~~bestandsopslag`), volgens `references/bedrijfsprofiel-sjabloon.md`. Vraag alleen naar de onderdelen die de gekozen units nodig hebben (zie de tabel in het sjabloon). Bestaat het profiel al, toon het en vraag alleen naar wijzigingen.
 

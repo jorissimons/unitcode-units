@@ -55,5 +55,6 @@ Sluit af met de vraag of de gebruiker de twijfelgevallen wil doorlopen. Pas na e
 
 - Verzin geen uren, tarieven of projecten. Wat niet te lezen is, wordt een twijfelgeval.
 - Tel een werkbon nooit dubbel: herken dezelfde bon in meerdere bestanden aan datum, medewerker en project.
+- Foto's van werkbonnen zijn niet altijd leesbaar via de koppeling met de bestandsopslag. Lukt dat niet, vraag de gebruiker de foto's in de chat te uploaden of in de werkmap te zetten.
 - Noem bedragen in euro met komma als decimaalteken, bijvoorbeeld € 1.234,50.
 - Schrijf kort en zakelijk Nederlands, zonder gedachtestreepjes.

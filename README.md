@@ -6,17 +6,17 @@ Centrale bron van de standaard werkprocessen (units) van Unitcode. Ondersteunde 
 
 | Code | Plugin | Versie | Status |
 | --- | --- | --- | --- |
-| UNIT.00 | `unitcode-basis` | 0.3.1 | Eerste versie, bij elke klant verplicht |
-| UNIT.01 | `unitcode-werkbon-factuur` | 0.1.2 | Eerste versie, in test |
-| UNIT.02 | `unitcode-slimme-mailbox` | 0.1.1 | Eerste versie, testset aanwezig |
-| UNIT.03 | `unitcode-offerte` | 0.1.1 | Eerste versie, testset aanwezig |
+| UNIT.00 | `unitcode-basis` | 0.3.2 | Eerste versie, bij elke klant verplicht |
+| UNIT.01 | `unitcode-werkbon-factuur` | 0.1.3 | Eerste versie, in test |
+| UNIT.02 | `unitcode-slimme-mailbox` | 0.1.2 | Eerste versie, testset aanwezig |
+| UNIT.03 | `unitcode-offerte` | 0.1.2 | Eerste versie, testset aanwezig |
 | UNIT.04 | `unitcode-planning-uren` | 0.1.1 | Eerste versie, testset aanwezig |
 | UNIT.05 | `unitcode-weekrapport` | 0.1.1 | Eerste versie, testset aanwezig |
 | UNIT.06 | `unitcode-kennisbank` | 0.1.1 | Eerste versie, testset aanwezig |
-| UNIT.07 | `unitcode-debiteuren` | 0.1.0 | Eerste versie, testset aanwezig |
+| UNIT.07 | `unitcode-debiteuren` | 0.1.1 | Eerste versie, testset aanwezig |
 | UNIT.08 | `unitcode-inkoopfacturen` | 0.1.0 | Eerste versie, testset aanwezig |
 | UNIT.09 | `unitcode-leads` | 0.1.0 | Eerste versie, testset aanwezig |
-| UNIT.10 | `unitcode-gespreksverslag` | 0.1.0 | Eerste versie, testset aanwezig |
+| UNIT.10 | `unitcode-gespreksverslag` | 0.1.1 | Eerste versie, testset aanwezig |
 | UNIT.11 | `unitcode-nieuwe-medewerker` | 0.1.0 | Eerste versie, testset aanwezig |
 | UNIT.12 | `unitcode-contracten` | 0.1.0 | Eerste versie, testset aanwezig |
 
@@ -25,6 +25,7 @@ Centrale bron van de standaard werkprocessen (units) van Unitcode. Ondersteunde 
 ### Zzp'er of klein bedrijf met Claude Pro (standaard)
 
 1. De klant neemt zelf Claude Pro op eigen naam en installeert de Claude-desktopapp.
+   Koppel daarna Microsoft 365 (of Google) bij Connectors. Bij een zakelijk Microsoft-account geeft de beheerder van de Microsoft-omgeving eerst één keer toestemming.
 2. In Claude: Cowork > Plugins > Add marketplace > `jorissimons/unitcode-units`.
 3. Installeer `unitcode-basis` en de units die de klant heeft afgenomen.
 4. Zet in Instellingen > Privacy het gebruik van gesprekken voor modeltraining uit.

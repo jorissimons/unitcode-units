@@ -16,4 +16,6 @@ metadata:
 5. Zet de berichten klaar als concept in `~~e-mail` of toon ze in de chat. Verstuur nooit.
 6. Lever een lijst: klant, facturen, stap, bedrag, en wat nog gecontroleerd moet worden (bijvoorbeeld een betaling die onderweg kan zijn).
 
+Bijlagen: via de mailkoppeling kan geen bijlage worden meegestuurd. Noem in het concept welke bijlage erbij hoort, zeg waar het bestand staat en meld dat de gebruiker het zelf toevoegt voor het versturen.
+
 Leg de taak vast met `unitcode-logboek` en volg `unitcode-werkwijze`.

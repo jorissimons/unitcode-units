@@ -16,4 +16,6 @@ metadata:
 5. Voeg de actiepunten toe aan `actielijst.xlsx` met status open.
 6. Lever op: het verslag als document in de map uit de instellingen, de lijst Te controleren, en op verzoek een concept-mail aan de ontvangers. Verstuur niet.
 
+Bijlagen: via de mailkoppeling kan geen bijlage worden meegestuurd. Noem in het concept welke bijlage erbij hoort, zeg waar het bestand staat en meld dat de gebruiker het zelf toevoegt voor het versturen.
+
 Leg de taak vast met `unitcode-logboek` en volg `unitcode-werkwijze`.

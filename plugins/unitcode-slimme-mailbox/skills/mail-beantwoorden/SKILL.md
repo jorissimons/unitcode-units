@@ -17,4 +17,6 @@ metadata:
 6. Geef een lijst: per concept de mail, wat er nog ingevuld of gecontroleerd moet worden.
 
 
+Bijlagen: via de mailkoppeling kan geen bijlage worden meegestuurd. Noem in het concept welke bijlage erbij hoort, zeg waar het bestand staat en meld dat de gebruiker het zelf toevoegt voor het versturen.
+
 Leg de taak vast met `unitcode-logboek` en volg `unitcode-werkwijze`.

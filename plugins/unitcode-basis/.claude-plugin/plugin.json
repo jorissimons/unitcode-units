@@ -1,8 +1,0 @@
-{
-  "name": "unitcode-basis",
-  "version": "0.3.1",
-  "description": "Unitcode-unit Basis: vaste werkwijze voor alle Unitcode-units, AI-afspraken op één A4 en hulp bij vragen. Hoort bij elke klant met de stap Basis.",
-  "author": { "name": "Unitcode" },
-  "homepage": "https://unitcode.nl",
-  "keywords": ["unitcode", "basis", "ai-afspraken", "mkb"]
-}

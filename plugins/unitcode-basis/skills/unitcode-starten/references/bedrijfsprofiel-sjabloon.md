@@ -21,6 +21,9 @@ Laatst bijgewerkt: [datum], door [naam]
 
 ## Omgeving en pakketten
 - Microsoft 365 / Google Workspace
+- Claude-abonnement: Pro / Team
+- Microsoft-account: zakelijk / persoonlijk; beheerder Microsoft-omgeving: [naam]; toestemming voor de koppeling gegeven op: [datum]
+- Mail staat bij: Microsoft / Google / andere partij
 - Boekhouding: Moneybird / Exact Online / Snelstart / AFAS / alleen Excel
 - Waar staan bestanden: [mappen]
 

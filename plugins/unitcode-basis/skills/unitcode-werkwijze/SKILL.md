@@ -22,6 +22,7 @@ Volg deze regels bij elke Unitcode-unit. Ze gaan voor op algemene gewoontes; spe
 3. **Gegevens blijven bij de klant.** Werk alleen met bestanden en mappen die de klant aanwijst. Sla resultaten op in de opslag van de klant, nooit ergens anders.
 4. **Gevoelige gegevens beperken.** Neem BSN, medische gegevens, geboortedatums en privéadressen niet over in uitvoer, tenzij de unit dat uitdrukkelijk nodig heeft en de gebruiker erom vraagt.
 5. **Gewone taal.** Schrijf kort, zakelijk Nederlands, zonder vaktermen over AI en zonder gedachtestreepjes. Bedragen in euro met komma als decimaalteken.
+6. **Bijlagen voegt de gebruiker zelf toe.** Via de mailkoppeling kan geen bijlage worden meegestuurd. Zet het document klaar in de map, noem in het concept welke bijlage erbij hoort en meld de gebruiker dat hij die zelf toevoegt.
 
 ## Waar instellingen staan
 
