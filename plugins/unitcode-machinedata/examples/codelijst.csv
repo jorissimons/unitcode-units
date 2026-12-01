@@ -1,0 +1,6 @@
+code;omschrijving;stilstand;eerste_actie
+E12;Lage zuigdruk;nee;Verdamper en ventilatoren controleren op ijsvorming
+E21;Hoge persdruk;ja;Condensor controleren op vervuiling en ventilatoren op werking
+E33;Deur te lang open;nee;Deur sluiten en deurcontact controleren
+E40;Compressor thermisch uitgeschakeld;ja;"Niet herstarten; monteur laten komen"
+E52;Ontdooicyclus te lang;nee;Ontdooielement en voeler laten controleren

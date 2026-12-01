@@ -1,0 +1,8 @@
+{
+  "name": "unitcode-machinedata",
+  "version": "0.1.0",
+  "description": "Unitcode-unit Machinedata en storingen: exportbestanden van machines omzetten naar een storingsrapport, een onderhoudsvooruitblik en uitleg bij foutcodes.",
+  "author": { "name": "Unitcode" },
+  "homepage": "https://unitcode.nl",
+  "keywords": ["machinedata", "storingen", "onderhoud", "canbus", "mkb", "unitcode"]
+}

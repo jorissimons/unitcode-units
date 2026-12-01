@@ -25,3 +25,4 @@
 - Gespreksverslag: 30 minuten per verslag.
 - Nieuwe medewerker: 60 minuten per inwerkplan.
 - Contracten en termijnen: 10 minuten per vastgelegd contract, 30 minuten per overzicht.
+- Machinedata en storingen: 45 minuten per storingsrapport, 20 minuten per onderhoudsoverzicht, 5 minuten per uitgelegde storing.

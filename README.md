@@ -19,6 +19,7 @@ Centrale bron van de standaard werkprocessen (units) van Unitcode. Ondersteunde 
 | UNIT.10 | `unitcode-gespreksverslag` | 0.1.1 | Eerste versie, testset aanwezig |
 | UNIT.11 | `unitcode-nieuwe-medewerker` | 0.1.0 | Eerste versie, testset aanwezig |
 | UNIT.12 | `unitcode-contracten` | 0.1.0 | Eerste versie, testset aanwezig |
+| UNIT.13 | `unitcode-machinedata` | 0.1.0 | Rapportkant, getest op verzonnen testset; nog geen echte machine-export |
 
 ## Bij een klant installeren
 

@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Standaard werkprocessen van Unitcode voor het MKB. Per klant worden alleen de afgenomen units aangezet.",
-    "version": "0.7.0"
+    "version": "0.8.0"
   },
   "plugins": [
     {
@@ -99,6 +99,13 @@
       "description": "UNIT.12 Contracten en termijnen: contracten, keuringen en verlengdata bijhouden en op tijd signaleren.",
       "version": "0.1.0",
       "category": "administratie"
+    },
+    {
+      "name": "unitcode-machinedata",
+      "source": "./plugins/unitcode-machinedata",
+      "description": "UNIT.13 Machinedata en storingen: exportbestanden van machines omzetten naar storingsrapport, onderhoudsvooruitblik en uitleg bij foutcodes.",
+      "version": "0.1.0",
+      "category": "techniek"
     }
   ]
 }
