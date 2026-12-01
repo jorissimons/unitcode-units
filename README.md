@@ -8,11 +8,11 @@ Centrale bron van de standaard werkprocessen (units) van Unitcode. Ondersteunde 
 | --- | --- | --- | --- |
 | UNIT.00 | `unitcode-basis` | 0.2.0 | Eerste versie, bij elke klant verplicht |
 | UNIT.01 | `unitcode-werkbon-factuur` | 0.1.1 | Eerste versie, in test |
-| UNIT.02 | Slimme mailbox | | Nog te bouwen |
-| UNIT.03 | Offerte op maat | | Nog te bouwen |
-| UNIT.04 | Planning en uren | | Nog te bouwen |
+| UNIT.02 | `unitcode-slimme-mailbox` | 0.1.0 | Eerste versie, testset aanwezig |
+| UNIT.03 | `unitcode-offerte` | 0.1.0 | Eerste versie, testset aanwezig |
+| UNIT.04 | `unitcode-planning-uren` | 0.1.0 | Eerste versie, testset aanwezig |
 | UNIT.05 | `unitcode-weekrapport` | 0.1.0 | Eerste versie, testset aanwezig |
-| UNIT.06 | Kennisbank | | Nog te bouwen |
+| UNIT.06 | `unitcode-kennisbank` | 0.1.0 | Eerste versie, testset aanwezig |
 
 ## Bij een klant installeren
 
