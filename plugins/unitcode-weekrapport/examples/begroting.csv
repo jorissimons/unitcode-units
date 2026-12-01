@@ -1,0 +1,4 @@
+projectnummer;naam;opdrachtgever;begroot_uren;begroot_kosten;omzet;start;gepland_einde;voortgang_pct;status
+P-2601;Montage koelunits hal 3;Opdrachtgever A;320;4500;24800;2026-10-05;2026-12-18;70;lopend
+P-2602;Onderhoud persstraat;Opdrachtgever B;120;800;9200;2026-11-02;2026-12-11;;lopend
+P-2603;Plaatsing serverrekken locatie Noord;Opdrachtgever A;200;6200;17500;2026-10-19;2026-12-04;55;lopend

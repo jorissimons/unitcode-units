@@ -1,0 +1,45 @@
+# Unitcode units
+
+Centrale bron van de standaard werkprocessen (units) van Unitcode. Ondersteunde omgevingen: Microsoft 365 (standaard) en Google Workspace. Deze repository is een plugin-marketplace voor Claude (Cowork en Claude Code).
+
+## Units
+
+| Code | Plugin | Versie | Status |
+| --- | --- | --- | --- |
+| UNIT.00 | `unitcode-basis` | 0.2.0 | Eerste versie, bij elke klant verplicht |
+| UNIT.01 | `unitcode-werkbon-factuur` | 0.1.1 | Eerste versie, in test |
+| UNIT.02 | Slimme mailbox | | Nog te bouwen |
+| UNIT.03 | Offerte op maat | | Nog te bouwen |
+| UNIT.04 | Planning en uren | | Nog te bouwen |
+| UNIT.05 | `unitcode-weekrapport` | 0.1.0 | Eerste versie, testset aanwezig |
+| UNIT.06 | Kennisbank | | Nog te bouwen |
+
+## Bij een klant installeren
+
+### Zzp'er of klein bedrijf met Claude Pro (standaard)
+
+1. De klant neemt zelf Claude Pro op eigen naam en installeert de Claude-desktopapp.
+2. In Claude: Cowork > Plugins > Add marketplace > `jorissimons/unitcode-units`.
+3. Installeer `unitcode-basis` en de units die de klant heeft afgenomen.
+4. Zet in Instellingen > Privacy het gebruik van gesprekken voor modeltraining uit.
+5. Maak in OneDrive (of Google Drive) een map `Unitcode` en deel die met Unitcode, zodat logboek en instellingen samen bekeken kunnen worden.
+6. Draai per unit de instel-skill samen met de klant.
+
+Updates: Claude haalt nieuwe versies op uit deze repository. Controleer bij een nieuwe versie bij de eerste klant of de update is binnengekomen.
+
+### Bedrijf met Claude Team
+
+1. Joris is Owner in de Claude Team-omgeving van de klant.
+2. Organisatie-instellingen > Plugins & skills > Marketplaces: voeg deze repository toe en zet automatische synchronisatie aan.
+3. Zet alleen de units aan die de klant heeft afgenomen (eventueel als verplicht).
+4. Draai per unit de instel-skill met de klant. De instellingen staan in de eigen opslag van de klant, nooit in deze repository.
+
+## Rechten
+
+Deze repository is openbaar zodat klanten de units zelf kunnen ophalen. De inhoud blijft eigendom van Unitcode: alle rechten voorbehouden. Gebruik buiten een afspraak met Unitcode is niet toegestaan.
+
+## Regels
+
+- Geen klantgegevens in deze repository: geen tarieven, namen, werkbonnen of instellingen van klanten.
+- Elke wijziging aan een unit krijgt een nieuw versienummer in `plugin.json` en in `marketplace.json`.
+- Een push naar `main` wordt binnen ongeveer 30 minuten bij alle gekoppelde klanten gesynchroniseerd. Test daarom eerst lokaal.

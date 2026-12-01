@@ -1,0 +1,34 @@
+{
+  "name": "unitcode-units",
+  "owner": {
+    "name": "Unitcode",
+    "url": "https://unitcode.nl"
+  },
+  "metadata": {
+    "description": "Standaard werkprocessen van Unitcode voor het MKB. Per klant worden alleen de afgenomen units aangezet.",
+    "version": "0.3.0"
+  },
+  "plugins": [
+    {
+      "name": "unitcode-basis",
+      "source": "./plugins/unitcode-basis",
+      "description": "UNIT.00 Basis: vaste werkwijze voor alle units, AI-afspraken op één A4, logboek met tijdwinst en hulp bij vragen.",
+      "version": "0.2.0",
+      "category": "basis"
+    },
+    {
+      "name": "unitcode-werkbon-factuur",
+      "source": "./plugins/unitcode-werkbon-factuur",
+      "description": "UNIT.01 Werkbon naar factuur: werkbonnen, urenbriefjes en foto's omzetten naar controleerbare factuurregels.",
+      "version": "0.1.1",
+      "category": "administratie"
+    },
+    {
+      "name": "unitcode-weekrapport",
+      "source": "./plugins/unitcode-weekrapport",
+      "description": "UNIT.05 Weekrapport en nacalculatie: elke maandag per project uren en kosten naast de begroting, afwijkingen bovenaan, en nacalculatie na afloop.",
+      "version": "0.1.0",
+      "category": "rapportage"
+    }
+  ]
+}

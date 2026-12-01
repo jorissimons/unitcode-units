@@ -1,0 +1,13 @@
+# Unitcode-unit: Basis (UNIT.00)
+
+Hoort bij elke klant die de stap Basis afneemt. Zorgt dat alle andere units op dezelfde manier werken en dat het team weet wat wel en niet mag.
+
+| Skill | Wat het doet |
+| --- | --- |
+| `unitcode-werkwijze` | Vaste regels voor alle Unitcode-units: mens keurt goed, twijfel melden, gegevens blijven bij de klant, waar de instellingen staan. |
+| `ai-afspraken` | Stelt samen met de klant de AI-afspraken op één A4 op en houdt ze bij. |
+| `unitcode-logboek` | Zet na elke taak één regel in `Unitcode/logboek.xlsx` (aantallen en tijdwinst, geen inhoud) en maakt het maandoverzicht. |
+| `unitcode-hulp` | Beantwoordt "welke units heb ik", "hoe werkt dit" en zet een hulpvraag aan Unitcode klaar. |
+
+## Installatie
+Zet deze plugin als verplicht aan in de organisatie van de klant. Maak in de opslag van de klant een map `Unitcode` aan; daarin komen de instellingen van alle units en de AI-afspraken.
