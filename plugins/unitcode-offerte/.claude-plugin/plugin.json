@@ -1,0 +1,16 @@
+{
+  "name": "unitcode-offerte",
+  "version": "0.1.2",
+  "description": "Unitcode-unit Offerte op maat: van aanvraag naar een complete offerte uit de eigen prijslijst, in de eigen huisstijl, plus opvolging van openstaande offertes.",
+  "author": {
+    "name": "Unitcode"
+  },
+  "homepage": "https://unitcode.nl",
+  "keywords": [
+    "offerte",
+    "prijslijst",
+    "sales",
+    "mkb",
+    "unitcode"
+  ]
+}
