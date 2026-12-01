@@ -6,7 +6,7 @@ Centrale bron van de standaard werkprocessen (units) van Unitcode. Ondersteunde 
 
 | Code | Plugin | Versie | Status |
 | --- | --- | --- | --- |
-| UNIT.00 | `unitcode-basis` | 0.3.3 | Eerste versie, bij elke klant verplicht |
+| UNIT.00 | `unitcode-basis` | 0.4.0 | Eerste versie, bij elke klant verplicht |
 | UNIT.01 | `unitcode-werkbon-factuur` | 0.1.3 | Eerste versie, in test |
 | UNIT.02 | `unitcode-slimme-mailbox` | 0.1.2 | Eerste versie, testset aanwezig |
 | UNIT.03 | `unitcode-offerte` | 0.1.2 | Eerste versie, testset aanwezig |

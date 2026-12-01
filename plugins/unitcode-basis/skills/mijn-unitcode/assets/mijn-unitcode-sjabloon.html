@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mijn Unitcode</title>
+<style>
+:root{--bg:#f6f8fc;--panel:#fff;--ink:#051D3F;--text:#2a3550;--mute:#667391;--line:#dde4ef;--blue:#1A5CB8;--soft:#eaf1fb;--ok:#147a52;--warn:#a85408;--warnsoft:#fdf2e3}
+@media (prefers-color-scheme:dark){:root{--bg:#04142c;--panel:#0a2147;--ink:#f2f6fc;--text:#cdd8ea;--mute:#8fa1c0;--line:#1c3661;--blue:#7db1ff;--soft:#0e2850;--ok:#62d6a5;--warn:#ffb877;--warnsoft:#3a2a14}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 "Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;padding:32px 20px 56px}
+.wrap{max-width:980px;margin:0 auto}
+header{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:flex-end;margin-bottom:28px}
+.merk{font-size:13px;font-weight:600;color:var(--blue);letter-spacing:.04em}
+h1{font-size:30px;line-height:1.2;color:var(--ink);margin:4px 0 0;font-weight:600}
+h2{font-size:19px;color:var(--ink);margin:0 0 14px;font-weight:600}
+.bij{font-size:14px;color:var(--mute)}
+section{margin-top:36px}
+.meters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.meter{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+.meter.groot{background:var(--ink);border-color:var(--ink)}
+.meter.groot b,.meter.groot small{color:var(--bg)}
+.meter b{display:block;font-size:30px;line-height:1.1;color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+.meter small{display:block;font-size:14px;color:var(--mute);margin-top:6px}
+.staaf{display:flex;align-items:flex-end;gap:10px;height:150px;padding:14px 16px 0;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.staaf div{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+.staaf i{display:block;width:100%;max-width:56px;background:var(--blue);border-radius:5px 5px 0 0;min-height:2px}
+.staaf span{font-size:12px;color:var(--mute);padding:6px 0 8px;white-space:nowrap}
+.staaf em{font-style:normal;font-size:12px;color:var(--ink);font-weight:600;padding-bottom:4px}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th{text-align:left;font-size:13px;color:var(--mute);font-weight:600;padding:11px 14px;border-bottom:1px solid var(--line)}
+td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td b{color:var(--ink);font-weight:600}
+td small{display:block;color:var(--mute);font-size:14px}
+.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;font-size:13px;font-weight:600;border-radius:999px;padding:2px 10px;background:var(--soft);color:var(--blue);white-space:nowrap}
+.tag.w{background:var(--warnsoft);color:var(--warn)}
+.twee{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.kaart{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+.kaart ul{margin:0;padding-left:20px}.kaart li{margin-bottom:8px}
+.kaart p{margin:0 0 8px}
+.leeg{color:var(--mute);font-size:15px}
+.tblwrap{overflow-x:auto}
+footer{margin-top:40px;font-size:14px;color:var(--mute);border-top:1px solid var(--line);padding-top:16px}
+@media (max-width:760px){.meters,.twee{grid-template-columns:repeat(2,minmax(0,1fr))}.twee{grid-template-columns:minmax(0,1fr)}h1{font-size:25px}.verberg{display:none}}
+</style></head><body>
+<!-- UNITCODE-DATA-BEGIN: vervang alleen het JSON-object hieronder -->
+<script type="application/json" id="data">
+{"bedrijf":"Voorbeeld Montage BV","bijgewerkt":"2026-12-07","uurwaarde":45,
+"maand":{"label":"december 2026","minuten":310,"stuks":58,"taken":14},
+"totaal":{"minuten":1420,"stuks":264,"taken":61,"sinds":"2026-10-01"},
+"perMaand":[{"label":"okt","minuten":410},{"label":"nov","minuten":700},{"label":"dec","minuten":310}],
+"units":[{"code":"UNIT.01","naam":"Werkbon naar factuur","ingesteld":true,"laatst":"2026-12-07","dezeMaand":4,"vraag":"Verwerk de werkbonnen van deze week"},
+{"code":"UNIT.05","naam":"Weekrapport en nacalculatie","ingesteld":true,"laatst":"2026-12-07","dezeMaand":1,"vraag":"Maak het weekrapport"},
+{"code":"UNIT.02","naam":"Slimme mailbox","ingesteld":false,"laatst":"","dezeMaand":0,"vraag":"Stel de slimme mailbox in"}],
+"aandacht":["Slimme mailbox is geïnstalleerd maar nog niet ingesteld","In de werkbon-instellingen ontbreekt het tarief voor reisuren"],
+"tips":["Leg het tarief voor reisuren vast: daardoor moest je deze maand 9 bonnen nakijken","Laat monteurs het projectnummer in hun urenbericht zetten; 6 meldingen waren niet te koppelen"],
+"aanbevolen":[{"naam":"Debiteuren en herinneringen","waarom":"Je factureert nu wekelijks; deze unit houdt bij wie nog moet betalen"}],
+"contact":{"volgende":"Kwartaalcheck op 14 januari 2027","naam":"Joris Simons","mail":"info@unitcode.nl","tel":"06 23 18 73 60"}}
+</script>
+<!-- UNITCODE-DATA-EIND -->
+<div class="wrap">
+<header><div><div class="merk">UNITCODE</div><h1 id="titel"></h1></div><div class="bij" id="bij"></div></header>
+<div class="meters" id="meters"></div>
+<section><h2>Bespaarde tijd per maand</h2><div class="staaf" id="staaf"></div><p class="bij" style="margin:8px 0 0">De bespaarde tijd is een schatting op basis van vaste minuten per taak.</p></section>
+<section><h2>Mijn units</h2><div class="tblwrap"><table><thead><tr><th>Unit</th><th>Status</th><th class="verberg">Laatst gebruikt</th><th class="n">Deze maand</th></tr></thead><tbody id="units"></tbody></table></div></section>
+<section class="twee"><div class="kaart"><h2>Vraagt aandacht</h2><div id="aandacht"></div></div><div class="kaart"><h2>Zo haal je er meer uit</h2><div id="tips"></div></div></section>
+<section class="twee"><div class="kaart"><h2>Past ook bij jou</h2><div id="aanbevolen"></div></div><div class="kaart"><h2>Contact</h2><div id="contact"></div></div></section>
+<footer>Dit overzicht is gemaakt uit het logboek in je eigen map Unitcode. Er staan geen klantgegevens of bedragen uit je administratie in.</footer>
+</div>
+<script>
+(function(){
+var d=JSON.parse(document.getElementById('data').textContent);
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function uur(m){var u=(m||0)/60;return (u>=10?Math.round(u):Math.round(u*10)/10).toLocaleString('nl-NL')+' uur'}
+function eur(n){return new Intl.NumberFormat('nl-NL',{style:'currency',currency:'EUR',maximumFractionDigits:0}).format(n||0)}
+function dat(s){if(!s)return 'nog niet';var p=s.split('-');return p.length===3?(+p[2])+'-'+(+p[1])+'-'+p[0]:s}
+document.getElementById('titel').textContent='Mijn Unitcode'+(d.bedrijf?' · '+d.bedrijf:'');
+document.getElementById('bij').textContent='Bijgewerkt op '+dat(d.bijgewerkt);
+var M=document.getElementById('meters'),m=d.maand||{},t=d.totaal||{};
+function meter(v,l,g){var x=el('div','meter'+(g?' groot':''));x.appendChild(el('b',null,v));x.appendChild(el('small',null,l));M.appendChild(x)}
+meter(uur(m.minuten),'bespaard in '+(m.label||'deze maand'),true);
+if(d.uurwaarde)meter(eur((t.minuten||0)/60*d.uurwaarde),'waarde sinds '+dat(t.sinds)+', tegen '+eur(d.uurwaarde)+' per uur');
+meter(uur(t.minuten),'bespaard in totaal');
+meter((t.stuks||0).toLocaleString('nl-NL'),'stuks verwerkt in '+(t.taken||0)+' taken');
+var S=document.getElementById('staaf'),pm=d.perMaand||[],mx=Math.max.apply(null,pm.map(function(p){return p.minuten||0}).concat([1]));
+if(!pm.length)S.appendChild(el('p','leeg','Nog geen gegevens.'));
+pm.forEach(function(p){var c=el('div');c.appendChild(el('em',null,uur(p.minuten)));var b=el('i');b.style.height=Math.round((p.minuten||0)/mx*100)+'%';c.appendChild(b);c.appendChild(el('span',null,p.label));S.appendChild(c)});
+var U=document.getElementById('units');(d.units||[]).forEach(function(u){var r=el('tr'),a=el('td');a.appendChild(el('b',null,u.naam));if(u.vraag)a.appendChild(el('small',null,'Vraag: "'+u.vraag+'"'));r.appendChild(a);
+ var s=el('td');s.appendChild(el('span','tag'+(u.ingesteld?'':' w'),u.ingesteld?'In gebruik':'Nog instellen'));r.appendChild(s);r.appendChild(el('td','verberg',dat(u.laatst)));r.appendChild(el('td','n',(u.dezeMaand||0)+' keer'));U.appendChild(r)});
+function lijst(id,a,leeg){var h=document.getElementById(id);if(!a||!a.length){h.appendChild(el('p','leeg',leeg));return}var ul=el('ul');a.forEach(function(x){ul.appendChild(el('li',null,x))});h.appendChild(ul)}
+lijst('aandacht',d.aandacht,'Niets. Alles is ingesteld.');lijst('tips',d.tips,'Nog geen tips; die volgen na een paar weken gebruik.');
+var A=document.getElementById('aanbevolen');if(!(d.aanbevolen||[]).length)A.appendChild(el('p','leeg','Geen suggesties op dit moment.'));(d.aanbevolen||[]).forEach(function(x){var p=el('p');p.appendChild(el('b',null,x.naam));p.appendChild(document.createTextNode(': '+x.waarom));A.appendChild(p)});
+var C=document.getElementById('contact'),c=d.contact||{};if(c.volgende)C.appendChild(el('p',null,c.volgende));C.appendChild(el('p',null,(c.naam||'Unitcode')+', Unitcode'));C.appendChild(el('p',null,[c.mail,c.tel].filter(Boolean).join(' · ')));
+})();
+</script></body></html>

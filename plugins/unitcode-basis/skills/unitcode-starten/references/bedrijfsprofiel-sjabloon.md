@@ -18,6 +18,8 @@ Laatst bijgewerkt: [datum], door [naam]
 - Naam, adres, KvK, btw-nummer, IBAN
 - Contactpersoon en beheerder van Claude
 - Huisstijl: [pad naar sjabloon of logo]
+- Waarde per bespaard uur: € [bedrag] (voor het overzicht Mijn Unitcode; leeg = geen bedrag tonen)
+- Volgend spreekuur of kwartaalcheck: [datum]
 
 ## Omgeving en pakketten
 - Microsoft 365 / Google Workspace
