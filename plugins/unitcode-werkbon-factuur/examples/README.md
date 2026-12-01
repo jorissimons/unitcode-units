@@ -9,3 +9,7 @@ Gebruik `werkbon-instellingen.md` en `werkbonnen-wk48.txt`. Verwachte factuurreg
 - Kees, ABC: Te controleren (onbekende medewerker en opdrachtgever)
 
 Totaal zonder twijfelgevallen: VDB € 1.046,88, HOF € 317,50.
+
+Getest op 1 december 2026. De unit is strenger dan de minimale verwachting hierboven en meldt ook, terecht:
+- Werkbon 3: "reis 1,5 uur" staat alleen in de omschrijving; onduidelijk of de reistijd binnen of buiten 08:00-12:00 valt.
+- Werkbon 4: niet afgetekend, terwijl de instellingen niet zeggen of aftekenen verplicht is.
