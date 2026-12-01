@@ -1,0 +1,4 @@
+[30-11 websiteformulier] Naam: Petra de Korf, Bakkerij De Korf, petra@bakkerijdekorf.example. Vraag: onderhoudscontract voor twee koelcellen.
+[01-12 telefoonnotitie] Ron van Metaalwerken Oost belde, wil een prijs voor een nieuwe koelunit in hal 2, terugbellen op 06-00000000.
+[01-12 mail] Van: petra@bakkerijdekorf.example. Nog een vraag: kunnen jullie ook de vriescel meenemen?
+[01-12 websiteformulier] Naam: Student, vraag: mag ik stage lopen?

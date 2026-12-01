@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Standaard werkprocessen van Unitcode voor het MKB. Per klant worden alleen de afgenomen units aangezet.",
-    "version": "0.5.0"
+    "version": "0.6.0"
   },
   "plugins": [
     {
       "name": "unitcode-basis",
       "source": "./plugins/unitcode-basis",
       "description": "UNIT.00 Basis: startsessie om alle units in één keer in te stellen, vaste werkwijze, AI-afspraken, logboek met tijdwinst en hulp.",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "category": "basis"
     },
     {
@@ -57,6 +57,48 @@
       "description": "UNIT.06 Kennisbank: antwoord uit eigen procedures en handleidingen, altijd met bron, en nieuwe werkwijzen vastleggen.",
       "version": "0.1.1",
       "category": "kennis"
+    },
+    {
+      "name": "unitcode-debiteuren",
+      "source": "./plugins/unitcode-debiteuren",
+      "description": "UNIT.07 Debiteuren en herinneringen: openstaande facturen bijhouden en betalingsherinneringen klaarzetten.",
+      "version": "0.1.0",
+      "category": "administratie"
+    },
+    {
+      "name": "unitcode-inkoopfacturen",
+      "source": "./plugins/unitcode-inkoopfacturen",
+      "description": "UNIT.08 Inkoopfacturen en bonnetjes: uitlezen, controleren en klaarzetten voor de boekhouding.",
+      "version": "0.1.0",
+      "category": "administratie"
+    },
+    {
+      "name": "unitcode-leads",
+      "source": "./plugins/unitcode-leads",
+      "description": "UNIT.09 Leads en opvolging: alle aanvragen in één lijst met opvolgmomenten en concept-berichten.",
+      "version": "0.1.0",
+      "category": "verkoop"
+    },
+    {
+      "name": "unitcode-gespreksverslag",
+      "source": "./plugins/unitcode-gespreksverslag",
+      "description": "UNIT.10 Gespreksverslag en acties: van transcript of aantekeningen naar verslag met actiepunten.",
+      "version": "0.1.0",
+      "category": "communicatie"
+    },
+    {
+      "name": "unitcode-nieuwe-medewerker",
+      "source": "./plugins/unitcode-nieuwe-medewerker",
+      "description": "UNIT.11 Nieuwe medewerker: inwerkplan, checklist en antwoord op vragen van nieuwe mensen.",
+      "version": "0.1.0",
+      "category": "personeel"
+    },
+    {
+      "name": "unitcode-contracten",
+      "source": "./plugins/unitcode-contracten",
+      "description": "UNIT.12 Contracten en termijnen: contracten, keuringen en verlengdata bijhouden en op tijd signaleren.",
+      "version": "0.1.0",
+      "category": "administratie"
     }
   ]
 }

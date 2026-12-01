@@ -29,6 +29,12 @@ Doorloop de instel-skill van elke gekozen unit in deze volgorde, omdat latere un
 5. `offerte-instellen` (Offerte op maat)
 6. `mailbox-instellen` (Slimme mailbox)
 7. `kennisbank-instellen` (Kennisbank)
+8. `inkoop-instellen` (Inkoopfacturen en bonnetjes)
+9. `debiteuren-instellen` (Debiteuren en herinneringen)
+10. `leads-instellen` (Leads en opvolging)
+11. `verslag-instellen` (Gespreksverslag en acties)
+12. `contracten-instellen` (Contracten en termijnen)
+13. `inwerken-instellen` (Nieuwe medewerker)
 
 Elke instel-skill leest eerst `bedrijfsprofiel.md` en vraagt alleen wat specifiek is voor die unit. Sla tussendoor op, zodat de sessie onderbroken en later hervat kan worden. Houd in `bedrijfsprofiel.md` onder "Startsessie" bij welke units klaar zijn.
 

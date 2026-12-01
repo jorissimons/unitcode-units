@@ -1,0 +1,17 @@
+{
+  "name": "unitcode-inkoopfacturen",
+  "version": "0.1.0",
+  "description": "Unitcode-unit Inkoopfacturen en bonnetjes: facturen en bonnen uit mail en foto's uitlezen, controleren en klaarzetten voor de boekhouding.",
+  "author": {
+    "name": "Unitcode"
+  },
+  "homepage": "https://unitcode.nl",
+  "keywords": [
+    "inkoop",
+    "facturen",
+    "bonnetjes",
+    "boekhouding",
+    "mkb",
+    "unitcode"
+  ]
+}

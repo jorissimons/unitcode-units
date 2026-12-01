@@ -1,0 +1,16 @@
+{
+  "name": "unitcode-debiteuren",
+  "version": "0.1.0",
+  "description": "Unitcode-unit Debiteuren en herinneringen: openstaande facturen bijhouden en betalingsherinneringen klaarzetten in de eigen toon.",
+  "author": {
+    "name": "Unitcode"
+  },
+  "homepage": "https://unitcode.nl",
+  "keywords": [
+    "debiteuren",
+    "herinnering",
+    "facturen",
+    "mkb",
+    "unitcode"
+  ]
+}

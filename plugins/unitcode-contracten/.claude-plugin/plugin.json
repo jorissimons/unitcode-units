@@ -1,0 +1,17 @@
+{
+  "name": "unitcode-contracten",
+  "version": "0.1.0",
+  "description": "Unitcode-unit Contracten en termijnen: onderhoudscontracten, keuringen en verlengdata bijhouden en op tijd signaleren.",
+  "author": {
+    "name": "Unitcode"
+  },
+  "homepage": "https://unitcode.nl",
+  "keywords": [
+    "contracten",
+    "termijnen",
+    "onderhoud",
+    "keuringen",
+    "mkb",
+    "unitcode"
+  ]
+}

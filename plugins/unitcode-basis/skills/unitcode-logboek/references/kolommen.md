@@ -19,3 +19,9 @@
 - Nacalculatie: 90 minuten per project.
 - Mail (Slimme mailbox): 3 minuten per beantwoorde mail.
 - Offerte op maat: 20 minuten per offerte.
+- Debiteuren: 5 minuten per herinnering, 30 minuten per overzicht.
+- Inkoopfacturen: 3 minuten per factuur of bon.
+- Leads: 5 minuten per vastgelegde lead.
+- Gespreksverslag: 30 minuten per verslag.
+- Nieuwe medewerker: 60 minuten per inwerkplan.
+- Contracten en termijnen: 10 minuten per vastgelegd contract, 30 minuten per overzicht.

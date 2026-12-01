@@ -1,0 +1,5 @@
+Factuur 1 | Koeltechniek Groothandel BV | F-88120 | 2026-11-20 | excl 480,00 | btw 21% 100,80 | totaal 580,80 | NL00BANK0123456789
+Factuur 2 | Hoogwerker Verhuur Oost | 2611-045 | 2026-11-24 | excl 1680,00 | btw 21% 352,80 | totaal 2032,80 | NL00BANK0987654321
+Factuur 3 | Koeltechniek Groothandel BV | F-88120 | 2026-11-20 | excl 480,00 | btw 21% 100,80 | totaal 580,80 | NL00BANK0123456789
+Factuur 4 | Bouwmarkt | bon 5531 | 2026-11-25 | excl 41,28 | btw 21% 8,67 | totaal 50,00 | pin
+Factuur 5 | Koeltechniek Groothandel BV | F-88140 | 2026-11-27 | excl 300,00 | btw 21% 63,00 | totaal 363,00 | NL00BANK0555555555

@@ -1,0 +1,16 @@
+{
+  "name": "unitcode-leads",
+  "version": "0.1.0",
+  "description": "Unitcode-unit Leads en opvolging: aanvragen van website, mail en telefoon in één lijst, met opvolgmomenten en concept-berichten.",
+  "author": {
+    "name": "Unitcode"
+  },
+  "homepage": "https://unitcode.nl",
+  "keywords": [
+    "leads",
+    "sales",
+    "opvolging",
+    "mkb",
+    "unitcode"
+  ]
+}
