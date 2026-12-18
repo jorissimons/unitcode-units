@@ -23,7 +23,8 @@ Controleer voordat het instellen begint, en leg de antwoorden vast in het bedrij
 2. Microsoft 365 of Google Workspace, en bij Microsoft: zakelijk account of persoonlijk account (Outlook.com, Hotmail).
 3. Bij een zakelijk Microsoft-account: wie de beheerder van de Microsoft-omgeving is. Die moet één keer toestemming geven voor de koppeling met Claude. Is dat nog niet gebeurd, help dan dat te regelen en stel alleen de units in die zonder mail en agenda werken.
 4. Of de mail bij Microsoft of Google staat. Staat de mail bij een andere partij, dan werken de units voor mail en agenda niet via de koppeling; meld dat.
-5. Bij Pro: of in de privacy-instellingen het gebruik van gesprekken voor modeltraining uit staat.
+5. Of bij elke marketplace van Unitcode (Customize > Plugins > ⋮) **Sync automatically** aan staat. Zo niet, laat het de gebruiker aanzetten (zie `unitcode-bijwerken`), zodat nieuwe versies vanzelf binnenkomen.
+6. Bij Pro: of in de privacy-instellingen het gebruik van gesprekken voor modeltraining uit staat.
 Zie `references/koppelingen.md`.
 
 ## Stap 2: bedrijfsprofiel

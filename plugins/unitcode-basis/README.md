@@ -10,6 +10,7 @@ Hoort bij elke klant die de stap Basis afneemt. Zorgt dat alle andere units op d
 | `unitcode-logboek` | Zet na elke taak één regel in `Unitcode/logboek.xlsx` (aantallen en tijdwinst, geen inhoud) en maakt het maandoverzicht. Houdt `Unitcode/unitcode-status.md` bij: welke units geïnstalleerd en ingesteld zijn en wanneer ze voor het laatst zijn gebruikt. |
 | `mijn-unitcode` | Maakt het overzicht voor de klant (`Unitcode/mijn-unitcode.html`): bespaarde tijd, units in gebruik, aandachtspunten, tips en contact. |
 | `unitcode-hulp` | Beantwoordt "welke units heb ik", "hoe werkt dit" en zet een hulpvraag aan Unitcode klaar. |
+| `unitcode-bijwerken` | Noemt de versies van de Unitcode-units en loodst de gebruiker door het bijwerken ("update mijn units"); raadt aan eenmalig Sync automatically aan te zetten. Nieuw in 0.5.0. |
 
 ## Installatie
 Zet deze plugin als verplicht aan in de organisatie van de klant. Maak in de opslag van de klant een map `Unitcode` aan; daarin komen de instellingen van alle units en de AI-afspraken.
