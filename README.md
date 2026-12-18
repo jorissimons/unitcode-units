@@ -6,7 +6,7 @@ Centrale bron van de standaard werkprocessen (units) van Unitcode. Ondersteunde 
 
 | Code | Plugin | Versie | Status |
 | --- | --- | --- | --- |
-| UNIT.00 | `unitcode-basis` | 0.4.0 | Eerste versie, bij elke klant verplicht |
+| UNIT.00 | `unitcode-basis` | 0.5.0 | Bij elke klant verplicht; sinds 0.5.0 met `unitcode-bijwerken` ("update mijn units") |
 | UNIT.01 | `unitcode-werkbon-factuur` | 0.1.3 | Eerste versie, in test |
 | UNIT.02 | `unitcode-slimme-mailbox` | 0.1.2 | Eerste versie, testset aanwezig |
 | UNIT.03 | `unitcode-offerte` | 0.1.2 | Eerste versie, testset aanwezig |
@@ -28,12 +28,12 @@ Centrale bron van de standaard werkprocessen (units) van Unitcode. Ondersteunde 
 1. De klant neemt zelf Claude Pro op eigen naam en installeert de Claude-desktopapp.
    Koppel daarna Microsoft 365 (of Google) bij Connectors. Bij een zakelijk Microsoft-account geeft de beheerder van de Microsoft-omgeving eerst één keer toestemming.
 2. In Claude: Cowork > Plugins > Add marketplace > `jorissimons/unitcode-units`.
-3. Installeer `unitcode-basis` en de units die de klant heeft afgenomen.
+3. Installeer `unitcode-basis` en de units die de klant heeft afgenomen, en zet bij de marketplace (⋮) **Sync automatically** aan.
 4. Zet in Instellingen > Privacy het gebruik van gesprekken voor modeltraining uit.
 5. Maak in OneDrive (of Google Drive) een map `Unitcode` en deel die met Unitcode, zodat logboek en instellingen samen bekeken kunnen worden.
 6. Doe samen met de klant de startsessie ("start Unitcode"): het bedrijfsprofiel wordt één keer vastgelegd en alle afgenomen units worden na elkaar ingesteld.
 
-Updates: Claude haalt nieuwe versies op uit deze repository. Controleer bij een nieuwe versie bij de eerste klant of de update is binnengekomen.
+Updates: zet bij de installatie meteen **Customize > Plugins > ⋮ bij unitcode-units > Sync automatically** aan (staat standaard uit). Dan haalt Claude nieuwe versies zelf op. Met de hand of als het niet lukt: de klant typt "update mijn units" (skill `unitcode-bijwerken` in Basis). Controleer bij een nieuwe versie bij de eerste klant of de update is binnengekomen.
 
 ### Bedrijf met Claude Team
 
