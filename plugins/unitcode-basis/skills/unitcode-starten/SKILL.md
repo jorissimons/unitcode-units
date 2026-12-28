@@ -15,7 +15,7 @@ metadata:
 # Startsessie: alle units in één keer instellen
 
 ## Stap 1: welke units
-Kijk welke Unitcode-plugins zijn geïnstalleerd (namen beginnen met `unitcode-`) en bevestig met de gebruiker welke units ingesteld moeten worden. Noem de volgorde uit stap 3.
+Kijk welke Unitcode-plugins zijn geïnstalleerd (namen beginnen met `unitcode-`) en bevestig met de gebruiker welke units ingesteld moeten worden. Noem de volgorde uit stap 3. Is nog niet duidelijk welke units passen, of gebruikt de klant Claude al langer, stel dan eerst `unitcode-klantanalyse` voor.
 
 ## Stap 0: koppelingen controleren
 Controleer voordat het instellen begint, en leg de antwoorden vast in het bedrijfsprofiel onder "Omgeving en pakketten":
