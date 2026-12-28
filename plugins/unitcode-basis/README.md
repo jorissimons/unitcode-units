@@ -11,6 +11,7 @@ Hoort bij elke klant die de stap Basis afneemt. Zorgt dat alle andere units op d
 | `mijn-unitcode` | Maakt het overzicht voor de klant (`Unitcode/mijn-unitcode.html`): bespaarde tijd, units in gebruik, aandachtspunten, tips en contact. |
 | `unitcode-hulp` | Beantwoordt "welke units heb ik", "hoe werkt dit" en zet een hulpvraag aan Unitcode klaar. |
 | `unitcode-bijwerken` | Noemt de versies van de Unitcode-units en loodst de gebruiker door het bijwerken ("update mijn units"); raadt aan eenmalig Sync automatically aan te zetten. Nieuw in 0.5.0. |
+| `unitcode-klantanalyse` | Kijkt alleen mee: hoe wordt Claude nu gebruikt, welk werk komt terug, hoeveel tijd kost het, en welke projecten, units en agents passen daarbij. Eén rapport, pas na akkoord naar Unitcode. Nieuw in 0.6.0. |
 
 ## Installatie
 Zet deze plugin als verplicht aan in de organisatie van de klant. Maak in de opslag van de klant een map `Unitcode` aan; daarin komen de instellingen van alle units en de AI-afspraken.
